@@ -103,7 +103,7 @@ Verification covers:
 
 ### Testbench and Waveform
 
-![Full pipeline waveform](images/pipeline_waveform.png)
+![Full pipeline waveform](images/image.png)
 
 | Signal | Stage | What it shows |
 |---|---|---|
